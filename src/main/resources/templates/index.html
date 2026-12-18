@@ -6,33 +6,28 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Bull Spares & Bull Buckets</title>
-    <meta name="description" content="Bull Spares & Bull Buckets - Heavy machinery buckets, JCB spare parts, hydraulic pipes, hoses, bucket teeth and adapters.">
+    <meta name="description" content="Bull Spares and Bull Buckets - Heavy machinery buckets, JCB spare parts and hydraulic components.">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-
     <link rel="stylesheet" th:href="@{/css/style.css}">
 </head>
 
 <body>
 
-<!-- LOADER -->
-<div class="page-loader" id="pageLoader">
-    <div class="loader-content">
-        <div class="loader-logo">BULL<span>.</span></div>
-        <div class="loader-line"></div>
-        <p>POWERING PERFORMANCE</p>
-    </div>
+<!-- PRELOADER -->
+<div class="loader" id="loader">
+    <div class="loader-brand">BULL<span>.</span></div>
+    <div class="loader-bar"><span></span></div>
+    <p>POWERING PERFORMANCE</p>
 </div>
 
 <!-- TOP BAR -->
 <div class="topbar">
     <div class="container topbar-inner">
-        <span>YOUR TRUSTED HEAVY MACHINERY SPARES PARTNER</span>
+        <span>HEAVY MACHINERY SPARE PARTS</span>
         <span>QUALITY • RELIABILITY • PERFORMANCE</span>
     </div>
 </div>
@@ -42,25 +37,24 @@
     <div class="container">
 
         <a class="navbar-brand" href="#home">
-            <span class="brand-bull">BULL<span>.</span></span>
-            <span class="brand-sub">SPARES & BUCKETS</span>
+            <span class="logo-main">BULL<span>.</span></span>
+            <span class="logo-sub">SPARES & BUCKETS</span>
         </a>
 
         <button class="navbar-toggler" type="button"
-                data-bs-toggle="collapse" data-bs-target="#mainMenu"
-                aria-controls="mainMenu" aria-expanded="false"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu"
                 aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
         </button>
 
-        <div class="collapse navbar-collapse" id="mainMenu">
+        <div class="collapse navbar-collapse" id="navbarMenu">
             <ul class="navbar-nav ms-auto align-items-lg-center">
-                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-                <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
-                <li class="nav-item"><a class="nav-link" href="#why-us">Why Us</a></li>
+                <li class="nav-item"><a class="nav-link" href="#home">HOME</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+                <li class="nav-item"><a class="nav-link" href="#products">PRODUCTS</a></li>
+                <li class="nav-item"><a class="nav-link" href="#why-us">WHY US</a></li>
                 <li class="nav-item">
-                    <a class="nav-link nav-contact" href="#contact">Contact Us <span>↗</span></a>
+                    <a class="nav-link nav-button" href="#contact">CONTACT US ↗</a>
                 </li>
             </ul>
         </div>
@@ -72,91 +66,133 @@
 
     <div class="hero-background"></div>
     <div class="hero-grid"></div>
-    <div class="hero-glow"></div>
+    <div class="hero-circle circle-one"></div>
+    <div class="hero-circle circle-two"></div>
 
     <div class="container hero-container">
         <div class="row align-items-center">
 
-            <div class="col-lg-8 hero-content">
+            <div class="col-lg-8">
+                <div class="hero-content">
 
-                <div class="hero-tag reveal">
-                    <span class="pulse-dot"></span>
-                    HEAVY MACHINERY SPARE PARTS
+                    <div class="eyebrow reveal">
+                        <span class="live-dot"></span>
+                        YOUR MACHINERY PARTNER
+                    </div>
+
+                    <h1 class="hero-title reveal">
+                        BUILT FOR<br>
+                        <span>HEAVY</span><br>
+                        PERFORMANCE.
+                    </h1>
+
+                    <p class="hero-description reveal">
+                        Discover dependable buckets, hydraulic components
+                        and heavy machinery spare parts. The right products
+                        to keep your work moving.
+                    </p>
+
+                    <div class="hero-buttons reveal">
+                        <a href="#products" class="btn-primary">
+                            EXPLORE PRODUCTS <span>↗</span>
+                        </a>
+
+                        <a href="#contact" class="btn-secondary">
+                            CONTACT OUR TEAM
+                        </a>
+                    </div>
+
+                    <div class="hero-caption reveal">
+                        <span>01</span>
+                        <div></div>
+                        QUALITY PARTS. RELIABLE SOLUTIONS.
+                    </div>
+
                 </div>
-
-                <h1 class="hero-title reveal">
-                    BUILT TO<br>
-                    <span>HANDLE</span><br>
-                    THE TOUGHEST.
-                </h1>
-
-                <p class="hero-description reveal">
-                    Your reliable destination for heavy-duty buckets,
-                    hydraulic components and essential machinery spare parts.
-                    Quality products for demanding work environments.
-                </p>
-
-                <div class="hero-actions reveal">
-                    <a href="#products" class="btn-yellow">
-                        EXPLORE PRODUCTS <span>↗</span>
-                    </a>
-
-                    <a href="#contact" class="btn-outline">
-                        CONTACT US
-                    </a>
-                </div>
-
-                <div class="hero-bottom reveal">
-                    <span>ENGINEERED FOR WORK.</span>
-                    <span>READY FOR PERFORMANCE.</span>
-                </div>
-
             </div>
 
-            <div class="col-lg-4 hero-side">
-                <div class="hero-side-card reveal">
-                    <div class="hero-side-number">B</div>
-                    <div class="hero-side-line"></div>
-                    <p>POWERING YOUR<br> MACHINERY NEEDS</p>
-                    <span>BULL SPARES & BUCKETS</span>
+            <div class="col-lg-4">
+                <div class="hero-art reveal">
+
+                    <div class="art-ring ring-one"></div>
+                    <div class="art-ring ring-two"></div>
+
+                    <svg viewBox="0 0 420 360" class="hero-machine" role="img" aria-label="Illustration of a heavy machinery bucket">
+                        <defs>
+                            <linearGradient id="bucketGradient" x1="0" y1="0" x2="1" y2="1">
+                                <stop offset="0%" stop-color="#ffe36a"/>
+                                <stop offset="55%" stop-color="#e5ae00"/>
+                                <stop offset="100%" stop-color="#946c00"/>
+                            </linearGradient>
+                        </defs>
+
+                        <path d="M65 72 L180 55 L220 105 L190 160 L80 150 Z"
+                              fill="#454545" stroke="#888" stroke-width="8"/>
+
+                        <path d="M180 55 L300 72 L345 150 L310 220 L190 160 Z"
+                              fill="#292929" stroke="#888" stroke-width="8"/>
+
+                        <path d="M80 150 L190 160 L310 220 L265 290 L120 265 L65 210 Z"
+                              fill="url(#bucketGradient)" stroke="#ffda42" stroke-width="7"/>
+
+                        <path d="M120 265 L265 290 L240 330 L150 315 Z"
+                              fill="#c28e00" stroke="#ffda42" stroke-width="5"/>
+
+                        <path d="M150 315 L165 345 L185 320 Z" fill="#eee"/>
+                        <path d="M190 322 L205 352 L225 325 Z" fill="#eee"/>
+                        <path d="M230 325 L245 347 L260 320 Z" fill="#eee"/>
+
+                        <path d="M85 175 L190 190 L295 245"
+                              stroke="#fff0a6" stroke-width="5" fill="none" opacity=".5"/>
+                    </svg>
+
+                    <div class="art-label">
+                        <span>BUILT TO WORK</span>
+                        <strong>BULL.</strong>
+                    </div>
+
                 </div>
             </div>
 
         </div>
     </div>
 
-    <div class="hero-scroll">
-        <span></span> SCROLL TO EXPLORE
+    <div class="hero-bottom-line">
+        <span>ENGINEERED FOR DEMANDING WORK</span>
+        <span>SCROLL TO EXPLORE ↓</span>
     </div>
-
 </section>
 
-<!-- TRUST STRIP -->
-<section class="trust-strip">
+<!-- TRUST BAR -->
+<section class="trust-bar">
     <div class="container">
-        <div class="row g-3 text-center">
+        <div class="row g-3">
 
             <div class="col-6 col-md-3">
                 <div class="trust-item">
-                    <span>01</span> QUALITY PRODUCTS
+                    <span>01</span>
+                    <p>QUALITY FOCUSED</p>
                 </div>
             </div>
 
             <div class="col-6 col-md-3">
                 <div class="trust-item">
-                    <span>02</span> RELIABLE SOLUTIONS
+                    <span>02</span>
+                    <p>HEAVY MACHINERY</p>
                 </div>
             </div>
 
             <div class="col-6 col-md-3">
                 <div class="trust-item">
-                    <span>03</span> MACHINERY EXPERTISE
+                    <span>03</span>
+                    <p>RELIABLE PRODUCTS</p>
                 </div>
             </div>
 
             <div class="col-6 col-md-3">
                 <div class="trust-item">
-                    <span>04</span> CUSTOMER SUPPORT
+                    <span>04</span>
+                    <p>CUSTOMER SUPPORT</p>
                 </div>
             </div>
 
@@ -165,232 +201,254 @@
 </section>
 
 <!-- ABOUT -->
-<section class="about-section section-padding" id="about">
+<section class="about-section section-space" id="about">
     <div class="container">
         <div class="row align-items-center g-5">
 
             <div class="col-lg-6 reveal">
-                <div class="about-visual">
-                    <div class="about-image-main image-frame">
-                        <img
-                            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1100&q=85"
-                            alt="Construction machinery"
-                            onerror="imageFallback(this)">
-                        <div class="image-fallback">BULL SPARES</div>
-                    </div>
+                <div class="about-illustration">
 
-                    <div class="about-stamp">
-                        <span>BUILT</span>
-                        <strong>FOR</strong>
-                        <span>WORK</span>
-                    </div>
+                    <div class="about-big-text">BULL</div>
 
-                    <div class="about-image-caption">
-                        <span>01 / OUR COMMITMENT</span>
-                        <strong>QUALITY & RELIABILITY</strong>
-                    </div>
+                    <svg viewBox="0 0 500 370" class="about-svg" role="img" aria-label="Heavy machinery bucket illustration">
+                        <path d="M90 70 L260 85 L340 170 L305 285 L120 265 L65 180 Z"
+                              fill="#e7b500" stroke="#fff0a0" stroke-width="8"/>
+
+                        <path d="M90 70 L260 85 L240 130 L80 115 Z"
+                              fill="#292929" stroke="#777" stroke-width="7"/>
+
+                        <path d="M65 180 L120 265 L305 285"
+                              fill="none" stroke="#ffdf55" stroke-width="9"/>
+
+                        <path d="M120 265 L145 320 L175 270 Z" fill="#aaa"/>
+                        <path d="M190 278 L210 335 L235 282 Z" fill="#aaa"/>
+                        <path d="M255 285 L275 330 L300 290 Z" fill="#aaa"/>
+
+                        <path d="M110 135 L250 150 L320 210"
+                              stroke="#fff" stroke-width="6" opacity=".3" fill="none"/>
+                    </svg>
+
+                    <div class="about-corner">01 / ABOUT BULL</div>
                 </div>
             </div>
 
             <div class="col-lg-6 reveal">
-                <span class="section-label">WHO WE ARE</span>
+                <span class="section-tag">WHO WE ARE</span>
 
                 <h2 class="section-title">
-                    POWERING YOUR<br>
-                    <span>MACHINERY NEEDS.</span>
+                    THE POWER<br>
+                    BEHIND YOUR<br>
+                    <span>MACHINERY.</span>
                 </h2>
 
-                <p class="section-description">
+                <p class="body-copy">
                     Bull Spares & Bull Buckets focuses on providing
                     dependable heavy machinery spare parts, durable
                     buckets and essential equipment components.
                 </p>
 
-                <p class="section-description">
+                <p class="body-copy">
                     We believe in quality products, reliable service
-                    and building long-term relationships with our customers.
-                    Our goal is to support the machinery that keeps
-                    your work moving.
+                    and long-term customer relationships. Our goal
+                    is to support the machinery that keeps your
+                    business moving.
                 </p>
 
-                <a href="#products" class="text-link">DISCOVER OUR PRODUCTS ↗</a>
-
+                <a href="#products" class="text-button">
+                    EXPLORE OUR PRODUCTS <span>↗</span>
+                </a>
             </div>
+
         </div>
     </div>
 </section>
 
 <!-- PRODUCTS -->
-<section class="products-section section-padding" id="products">
+<section class="products-section section-space" id="products">
     <div class="container">
 
         <div class="section-heading reveal">
             <div>
-                <span class="section-label">WHAT WE OFFER</span>
+                <span class="section-tag">OUR PRODUCT COLLECTION</span>
                 <h2 class="section-title">
-                    OUR <span>PRODUCTS.</span>
+                    PRODUCTS THAT<br>
+                    <span>GET THE JOB DONE.</span>
                 </h2>
             </div>
 
             <p>
                 Explore our range of heavy machinery buckets,
-                hydraulic components and spare parts.
+                bucket components and hydraulic spare parts.
             </p>
         </div>
 
         <div class="row g-4">
 
-            <!-- PRODUCT 1 -->
+            <!-- BUCKETS -->
             <div class="col-md-6 col-lg-4 reveal">
                 <div class="product-card">
-                    <div class="product-image">
-                        <img
-                            src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=900&q=85"
-                            alt="Heavy duty excavator bucket"
-                            loading="lazy"
-                            onerror="imageFallback(this)">
-                        <div class="image-fallback">BULL BUCKETS</div>
-                        <span class="product-number">01</span>
-                        <span class="product-category">BUCKET RANGE</span>
+                    <div class="product-visual visual-yellow">
+                        <span class="product-count">01</span>
+
+                        <svg viewBox="0 0 320 220" role="img" aria-label="Excavator bucket illustration">
+                            <path d="M35 35 L140 45 L195 100 L170 175 L70 160 L30 100 Z"
+                                  fill="#292929" stroke="#777" stroke-width="7"/>
+                            <path d="M70 90 L200 95 L275 140 L240 190 L90 170 L45 125 Z"
+                                  fill="#f1bd00" stroke="#ffe16b" stroke-width="6"/>
+                            <path d="M90 170 L105 210 L130 174 Z" fill="#eee"/>
+                            <path d="M155 180 L170 218 L195 184 Z" fill="#eee"/>
+                            <path d="M220 184 L240 213 L260 175 Z" fill="#eee"/>
+                        </svg>
+
+                        <span class="visual-caption">BULL BUCKETS</span>
                     </div>
 
-                    <div class="product-info">
-                        <span class="product-index">01 / BULL BUCKETS</span>
-                        <h3>BULL EXCAVATOR BUCKETS</h3>
-                        <p>
-                            Heavy-duty bucket solutions for excavation
-                            and earthmoving applications.
-                        </p>
+                    <div class="product-content">
+                        <span class="product-category">01 / BUCKET RANGE</span>
+                        <h3>EXCAVATOR BUCKETS</h3>
+                        <p>Heavy-duty bucket solutions for excavation and earthmoving applications.</p>
                         <a href="#contact">ENQUIRE NOW <span>↗</span></a>
                     </div>
                 </div>
             </div>
 
-            <!-- PRODUCT 2 -->
+            <!-- TEETH -->
             <div class="col-md-6 col-lg-4 reveal">
                 <div class="product-card">
-                    <div class="product-image">
-                        <img
-                            src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85"
-                            alt="Industrial metal components"
-                            loading="lazy"
-                            onerror="imageFallback(this)">
-                        <div class="image-fallback">BUCKET TEETH</div>
-                        <span class="product-number">02</span>
-                        <span class="product-category">BUCKET PARTS</span>
+                    <div class="product-visual visual-dark">
+                        <span class="product-count">02</span>
+
+                        <svg viewBox="0 0 320 220" role="img" aria-label="Bucket teeth illustration">
+                            <path d="M40 65 L280 65 L250 115 L70 115 Z"
+                                  fill="#777" stroke="#aaa" stroke-width="5"/>
+                            <path d="M65 112 L95 185 L125 112 Z" fill="#d0d0d0"/>
+                            <path d="M130 112 L160 185 L190 112 Z" fill="#eee"/>
+                            <path d="M195 112 L225 185 L255 112 Z" fill="#bbb"/>
+                            <path d="M65 112 L95 185 L125 112" fill="none" stroke="#777" stroke-width="4"/>
+                        </svg>
+
+                        <span class="visual-caption">BUCKET TEETH</span>
                     </div>
 
-                    <div class="product-info">
-                        <span class="product-index">02 / BUCKET PARTS</span>
+                    <div class="product-content">
+                        <span class="product-category">02 / BUCKET PARTS</span>
                         <h3>BUCKET TEETH</h3>
-                        <p>
-                            Replacement bucket teeth designed for
-                            demanding digging applications.
-                        </p>
+                        <p>Replacement bucket teeth for demanding digging and ground penetration.</p>
                         <a href="#contact">ENQUIRE NOW <span>↗</span></a>
                     </div>
                 </div>
             </div>
 
-            <!-- PRODUCT 3 -->
+            <!-- ADAPTERS -->
             <div class="col-md-6 col-lg-4 reveal">
                 <div class="product-card">
-                    <div class="product-image">
-                        <img
-                            src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85"
-                            alt="Industrial machinery components"
-                            loading="lazy"
-                            onerror="imageFallback(this)">
-                        <div class="image-fallback">BUCKET ADAPTERS</div>
-                        <span class="product-number">03</span>
-                        <span class="product-category">BUCKET PARTS</span>
+                    <div class="product-visual visual-yellow">
+                        <span class="product-count">03</span>
+
+                        <svg viewBox="0 0 320 220" role="img" aria-label="Bucket adapter illustration">
+                            <path d="M75 50 L225 50 L255 90 L220 140 L90 140 L55 90 Z"
+                                  fill="#888" stroke="#ddd" stroke-width="7"/>
+                            <path d="M105 140 L130 195 L165 140 Z"
+                                  fill="#bbb" stroke="#eee" stroke-width="5"/>
+                            <circle cx="150" cy="95" r="22" fill="#333" stroke="#f5c400" stroke-width="8"/>
+                            <path d="M75 50 L95 30 L220 30 L225 50" fill="#555"/>
+                        </svg>
+
+                        <span class="visual-caption">BUCKET ADAPTERS</span>
                     </div>
 
-                    <div class="product-info">
-                        <span class="product-index">03 / BUCKET PARTS</span>
+                    <div class="product-content">
+                        <span class="product-category">03 / BUCKET PARTS</span>
                         <h3>BUCKET ADAPTERS</h3>
-                        <p>
-                            Essential bucket attachment components
-                            for compatible machinery applications.
-                        </p>
+                        <p>Essential bucket attachment components for compatible machinery.</p>
                         <a href="#contact">ENQUIRE NOW <span>↗</span></a>
                     </div>
                 </div>
             </div>
 
-            <!-- PRODUCT 4 -->
+            <!-- PIPES -->
             <div class="col-md-6 col-lg-4 reveal">
                 <div class="product-card">
-                    <div class="product-image">
-                        <img
-                            src="https://images.unsplash.com/photo-1581092335397-9fa3411b6b1b?auto=format&fit=crop&w=900&q=85"
-                            alt="Industrial hydraulic pipes"
-                            loading="lazy"
-                            onerror="imageFallback(this)">
-                        <div class="image-fallback">HYDRAULIC PIPES</div>
-                        <span class="product-number">04</span>
-                        <span class="product-category">HYDRAULIC PARTS</span>
+                    <div class="product-visual visual-dark">
+                        <span class="product-count">04</span>
+
+                        <svg viewBox="0 0 320 220" role="img" aria-label="Hydraulic pipes illustration">
+                            <path d="M65 165 L65 70 Q65 40 100 40 L220 40 Q255 40 255 75 L255 150"
+                                  fill="none" stroke="#999" stroke-width="24"/>
+                            <path d="M65 165 L65 70 Q65 40 100 40 L220 40 Q255 40 255 75 L255 150"
+                                  fill="none" stroke="#ddd" stroke-width="9"/>
+                            <rect x="43" y="150" width="45" height="30" rx="5" fill="#f1bd00"/>
+                            <rect x="232" y="145" width="45" height="30" rx="5" fill="#f1bd00"/>
+                            <path d="M100 40 L100 80 M220 40 L220 80"
+                                  stroke="#666" stroke-width="6"/>
+                        </svg>
+
+                        <span class="visual-caption">HYDRAULIC PIPES</span>
                     </div>
 
-                    <div class="product-info">
-                        <span class="product-index">04 / HYDRAULIC PARTS</span>
+                    <div class="product-content">
+                        <span class="product-category">04 / HYDRAULIC PARTS</span>
                         <h3>HYDRAULIC PIPES</h3>
-                        <p>
-                            Hydraulic pipe components for machinery
-                            systems and equipment requirements.
-                        </p>
+                        <p>Hydraulic pipe components for machinery and equipment systems.</p>
                         <a href="#contact">ENQUIRE NOW <span>↗</span></a>
                     </div>
                 </div>
             </div>
 
-            <!-- PRODUCT 5 -->
+            <!-- HOSES -->
             <div class="col-md-6 col-lg-4 reveal">
                 <div class="product-card">
-                    <div class="product-image">
-                        <img
-                            src="https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=900&q=85"
-                            alt="Industrial hydraulic hoses"
-                            loading="lazy"
-                            onerror="imageFallback(this)">
-                        <div class="image-fallback">HYDRAULIC HOSES</div>
-                        <span class="product-number">05</span>
-                        <span class="product-category">HYDRAULIC PARTS</span>
+                    <div class="product-visual visual-yellow">
+                        <span class="product-count">05</span>
+
+                        <svg viewBox="0 0 320 220" role="img" aria-label="Hydraulic hose illustration">
+                            <path d="M55 155 C55 30 265 30 265 155"
+                                  fill="none" stroke="#333" stroke-width="34"/>
+                            <path d="M55 155 C55 30 265 30 265 155"
+                                  fill="none" stroke="#777" stroke-width="20"/>
+                            <path d="M55 155 C55 30 265 30 265 155"
+                                  fill="none" stroke="#aaa" stroke-width="4" stroke-dasharray="5 8"/>
+                            <rect x="35" y="137" width="40" height="38" rx="5" fill="#e5b000"/>
+                            <rect x="245" y="137" width="40" height="38" rx="5" fill="#e5b000"/>
+                        </svg>
+
+                        <span class="visual-caption">HYDRAULIC HOSES</span>
                     </div>
 
-                    <div class="product-info">
-                        <span class="product-index">05 / HYDRAULIC PARTS</span>
+                    <div class="product-content">
+                        <span class="product-category">05 / HYDRAULIC PARTS</span>
                         <h3>HYDRAULIC HOSES</h3>
-                        <p>
-                            Hydraulic hose and fitting solutions
-                            for heavy machinery applications.
-                        </p>
+                        <p>Hydraulic hose and fitting solutions for heavy machinery applications.</p>
                         <a href="#contact">ENQUIRE NOW <span>↗</span></a>
                     </div>
                 </div>
             </div>
 
-            <!-- PRODUCT 6 -->
+            <!-- PINS -->
             <div class="col-md-6 col-lg-4 reveal">
                 <div class="product-card">
-                    <div class="product-image">
-                        <img
-                            src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=85"
-                            alt="Metal machinery spare parts"
-                            loading="lazy"
-                            onerror="imageFallback(this)">
-                        <div class="image-fallback">PINS & BUSHES</div>
-                        <span class="product-number">06</span>
-                        <span class="product-category">MACHINERY PARTS</span>
+                    <div class="product-visual visual-dark">
+                        <span class="product-count">06</span>
+
+                        <svg viewBox="0 0 320 220" role="img" aria-label="Pins and bushes illustration">
+                            <rect x="55" y="70" width="210" height="42" rx="12"
+                                  fill="#999" stroke="#ddd" stroke-width="5"/>
+                            <rect x="90" y="55" width="22" height="72" rx="4" fill="#e9b800"/>
+                            <rect x="208" y="55" width="22" height="72" rx="4" fill="#e9b800"/>
+                            <circle cx="75" cy="91" r="8" fill="#333"/>
+                            <circle cx="245" cy="91" r="8" fill="#333"/>
+                            <path d="M95 150 L225 150 L210 190 L110 190 Z"
+                                  fill="#888" stroke="#ccc" stroke-width="6"/>
+                            <ellipse cx="160" cy="170" rx="24" ry="13" fill="#333" stroke="#e9b800" stroke-width="6"/>
+                        </svg>
+
+                        <span class="visual-caption">PINS & BUSHES</span>
                     </div>
 
-                    <div class="product-info">
-                        <span class="product-index">06 / MACHINERY PARTS</span>
+                    <div class="product-content">
+                        <span class="product-category">06 / MACHINERY PARTS</span>
                         <h3>PINS & BUSHES</h3>
-                        <p>
-                            Important replacement components
-                            for machinery joints and assemblies.
-                        </p>
+                        <p>Replacement components for machinery joints and assemblies.</p>
                         <a href="#contact">ENQUIRE NOW <span>↗</span></a>
                     </div>
                 </div>
@@ -398,29 +456,31 @@
 
         </div>
 
-        <div class="products-bottom reveal">
-            <span>LOOKING FOR A SPECIFIC SPARE PART?</span>
-            <a href="#contact">TALK TO OUR TEAM ↗</a>
+        <div class="product-footer reveal">
+            <p>LOOKING FOR A SPECIFIC MACHINERY PART?</p>
+            <a href="#contact">SEND YOUR ENQUIRY ↗</a>
         </div>
 
     </div>
 </section>
 
-<!-- WHY CHOOSE US -->
-<section class="why-section section-padding" id="why-us">
+<!-- WHY US -->
+<section class="why-section section-space" id="why-us">
     <div class="container">
 
-        <div class="section-heading centered-heading reveal">
-            <span class="section-label">THE BULL ADVANTAGE</span>
-            <h2 class="section-title">WHY CHOOSE <span>US?</span></h2>
-            <p>Focused on the products and service your machinery needs.</p>
+        <div class="center-heading reveal">
+            <span class="section-tag">THE BULL ADVANTAGE</span>
+            <h2 class="section-title">
+                WHY WORK <span>WITH US?</span>
+            </h2>
+            <p>Focused on quality, dependable products and customer relationships.</p>
         </div>
 
         <div class="row g-4">
 
             <div class="col-md-6 col-lg-3 reveal">
-                <div class="feature-card">
-                    <div class="feature-icon">⚙</div>
+                <div class="why-card">
+                    <div class="why-icon">⚙</div>
                     <span>01</span>
                     <h3>QUALITY FOCUS</h3>
                     <p>Products selected with attention to quality and reliability.</p>
@@ -428,17 +488,17 @@
             </div>
 
             <div class="col-md-6 col-lg-3 reveal">
-                <div class="feature-card">
-                    <div class="feature-icon">🚜</div>
+                <div class="why-card">
+                    <div class="why-icon">🚜</div>
                     <span>02</span>
                     <h3>MACHINERY FOCUS</h3>
-                    <p>Product solutions for construction and heavy machinery needs.</p>
+                    <p>Solutions for construction and heavy machinery requirements.</p>
                 </div>
             </div>
 
             <div class="col-md-6 col-lg-3 reveal">
-                <div class="feature-card">
-                    <div class="feature-icon">🤝</div>
+                <div class="why-card">
+                    <div class="why-icon">🤝</div>
                     <span>03</span>
                     <h3>CUSTOMER FIRST</h3>
                     <p>We value every customer and every product enquiry.</p>
@@ -446,11 +506,11 @@
             </div>
 
             <div class="col-md-6 col-lg-3 reveal">
-                <div class="feature-card">
-                    <div class="feature-icon">🛠</div>
+                <div class="why-card">
+                    <div class="why-icon">🛠</div>
                     <span>04</span>
                     <h3>RELIABLE SERVICE</h3>
-                    <p>Dedicated support for your machinery requirements.</p>
+                    <p>Dedicated support for your machinery spare requirements.</p>
                 </div>
             </div>
 
@@ -460,41 +520,37 @@
 
 <!-- CTA -->
 <section class="cta-section">
-    <div class="cta-pattern"></div>
-
     <div class="container reveal">
-        <div class="row align-items-center g-4">
-            <div class="col-lg-8">
-                <span class="cta-label">LET'S KEEP YOUR MACHINERY MOVING</span>
-                <h2>READY FOR YOUR<br><span>NEXT BIG JOB?</span></h2>
+        <div class="cta-inner">
+            <div>
+                <span>YOUR NEXT JOB STARTS HERE</span>
+                <h2>LET'S GET<br><strong>TO WORK.</strong></h2>
             </div>
 
-            <div class="col-lg-4 text-lg-end">
-                <a href="#contact" class="btn-dark">GET IN TOUCH ↗</a>
-            </div>
+            <a href="#contact" class="btn-dark">CONTACT US ↗</a>
         </div>
     </div>
 </section>
 
 <!-- CONTACT -->
-<section class="contact-section section-padding" id="contact">
+<section class="contact-section section-space" id="contact">
     <div class="container">
 
-        <div class="section-heading centered-heading reveal">
-            <span class="section-label">GET IN TOUCH</span>
-            <h2 class="section-title">LET'S TALK <span>BUSINESS.</span></h2>
-            <p>Contact us for product details, availability and enquiries.</p>
+        <div class="center-heading reveal">
+            <span class="section-tag">LET'S CONNECT</span>
+            <h2 class="section-title">TALK TO <span>BULL.</span></h2>
+            <p>Have a product enquiry? Our team is ready to help.</p>
         </div>
 
-        <div class="contact-box reveal">
-            <div class="contact-copy">
-                <span>HAVE A PRODUCT ENQUIRY?</span>
-                <h3>WE'RE READY<br>TO HELP YOU.</h3>
-                <p>Tell us what spare part or machinery component you need.</p>
+        <div class="contact-panel reveal">
+            <div>
+                <span>NEED A SPARE PART?</span>
+                <h3>LET'S FIND THE<br>RIGHT SOLUTION.</h3>
+                <p>Contact us for product details and availability.</p>
             </div>
 
             <a href="https://wa.me/919629652670"
-               target="_blank" rel="noopener" class="btn-yellow">
+               target="_blank" rel="noopener" class="btn-primary">
                 CHAT ON WHATSAPP ↗
             </a>
         </div>
@@ -509,12 +565,12 @@
         <div class="row g-4">
 
             <div class="col-md-6">
-                <a href="#home" class="footer-brand">BULL<span>.</span></a>
-                <p class="footer-description">SPARES & BUCKETS</p>
-                <p>Quality. Reliability. Performance.</p>
+                <a href="#home" class="footer-logo">BULL<span>.</span></a>
+                <p>SPARES & BUCKETS</p>
+                <small>Quality. Reliability. Performance.</small>
             </div>
 
-            <div class="col-md-6 footer-links text-md-end">
+            <div class="col-md-6 footer-nav">
                 <h4>QUICK LINKS</h4>
                 <a href="#home">Home</a>
                 <a href="#about">About</a>
@@ -532,13 +588,11 @@
     </div>
 </footer>
 
-<!-- FLOATING WHATSAPP -->
+<!-- WHATSAPP -->
 <a href="https://wa.me/919629652670"
-   class="floating-whatsapp"
-   target="_blank"
-   rel="noopener"
-   aria-label="Contact us on WhatsApp">
-    <span>WA</span>
+   target="_blank" rel="noopener"
+   class="whatsapp-button" aria-label="WhatsApp">
+    WA
 </a>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
